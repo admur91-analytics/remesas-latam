@@ -16,7 +16,7 @@ Definido antes de ver los resultados:
 
 ## Datos
 - **Países:** Brasil, México, Argentina, Colombia, Chile y Perú, las 6 mayores economías de Latam por PIB nominal en 2025 según el Banco Mundial (ver el [primer proyecto](https://github.com/admur91-analytics/inflacion-mayores-economias-latam.git)).
-- **Indicador:** Personal remittances, received (% of GDP), Banco Mundial (World Development Indicators). Consulta: [fecha].
+- **Indicador:** Personal remittances, received (% of GDP), Banco Mundial (World Development Indicators). Consulta: [17-12-2026].
 - **Período:** 2000-2025.
 
 ### Datos faltantes
